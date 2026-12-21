@@ -2,20 +2,17 @@ function ExecuteScript(strId, triggerObject)
 {
   switch (strId)
   {
-      case "6EuUoATJODO":
+      case "6RUcBqYpNTY":
         Script1(triggerObject);
         break;
-      case "5wQx5ThV4tX":
+      case "6k1mgr0CROp":
         Script2(triggerObject);
         break;
-      case "5lMggiaDMsh":
+      case "6JBaWgor7Yw":
         Script3(triggerObject);
         break;
-      case "64cnYiaI886":
+      case "6dIxHdMKwiZ":
         Script4(triggerObject);
-        break;
-      case "5y4BhZOqYJM":
-        Script5(triggerObject);
         break;
   }
 }
@@ -50,23 +47,6 @@ var resumeTimeline = player.resumeTimeline;
 var seekTimeline = player.seekTimeline;
 window.Script1 = function(triggerObject)
 {
-  const target = object('6JCQIGlO83b');
-const duration = 750;
-const easing = 'ease-out';
-const id = '6IdIM5iDtGX';
-const floatAmount = 5;
-player.addForTriggers(
-id,
-target.animate(
-[ {translate: `0 -${floatAmount}px` } ]
-,
-  { fill: 'forwards', duration, easing }
-)
-);
-}
-
-window.Script2 = function(triggerObject)
-{
   const target = object('5ZkPjjPoNIo');
 const duration = 750;
 const easing = 'ease-out';
@@ -82,7 +62,7 @@ player.emphasis.bounce(bounceAmount)
 );
 }
 
-window.Script3 = function(triggerObject)
+window.Script2 = function(triggerObject)
 {
   const target = object('6AetnpHPZMI');
 const duration = 750;
@@ -99,7 +79,7 @@ player.emphasis.bounce(bounceAmount)
 );
 }
 
-window.Script4 = function(triggerObject)
+window.Script3 = function(triggerObject)
 {
   const target = object('6idsTv2qbQO');
 const duration = 250;
@@ -116,7 +96,7 @@ player.emphasis.bounce(bounceAmount)
 );
 }
 
-window.Script5 = function(triggerObject)
+window.Script4 = function(triggerObject)
 {
   const target = object('6dXAJ0tpi7z');
 const duration = 250;
